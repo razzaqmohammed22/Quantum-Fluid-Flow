@@ -6,7 +6,6 @@ It solves the linear advection equation, `du/dt + c du/dx = 0`. This is a learni
 
 ## Run on Windows
 
-Open Command Prompt in the project folder, then run these commands one at a time:
 
 ```bat
 py -m venv .venv
