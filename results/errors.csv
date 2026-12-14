@@ -1,0 +1,5 @@
+method,relative_L2_error
+Upwind,0.07560461723351045
+Lax-Wendroff,0.015386218667288842
+Quantum (statevector),0.00010485172326323715
+Quantum (shots),0.011087760451925988
